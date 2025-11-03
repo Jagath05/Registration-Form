@@ -1,0 +1,151 @@
+body {
+  background: #ffffff;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+.headd{
+    width: 100%;
+    height: 150px;
+    display: inline-flex;
+    line-height: 4px;
+    margin-top: 20px;
+    background-color: #1a9a82;
+}
+.head{
+    width: auto;
+    height: auto;
+   margin-top: 60px;
+}
+.cont {
+  max-width: 890px;
+  background: #fff;
+  margin: 40px auto;
+  padding: 38px 40px 28px 40px;
+  box-shadow: 0 0 10px #0002;
+  border-radius: 0;
+}
+.form-title {
+  font-size: 2.07em;
+  font-weight: 700;
+  margin-top: 10px;
+}
+.form-title .highlight {
+  color: #258973;
+}
+.form-info {
+  color: #32323a;
+  font-size: 8pt;
+  margin: 6px 0 24px -50px;
+}
+.section {
+  font-size: 12pt;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.add {
+  font-size: 1.04em;
+  font-weight: 700;
+  margin: 30px 0 6px 0;
+  border-bottom: 2px solid #e6e6e8;
+  padding-bottom: 3px;
+  display: inline-block;
+}
+.row, .address-row {
+  display: flex;
+  gap: 26px;
+  margin-bottom: 13px;
+}
+.column {
+  flex: 1;
+  min-width: 210px;
+}
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+  color: #222;
+  font-size: 1em;
+}
+input[type="text"], input[type="email"] {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #cfcfcf;
+  border-radius: 4px;
+  box-sizing: border-box;
+  font-size: 1em;
+  margin-bottom: 6px;
+}
+.gender-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.gender-row label {
+  font-weight: 400;
+  margin-left: 7px;
+  margin-bottom: 0;
+}
+input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: #191b1e;
+}
+.form-footer {
+  margin-top: 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+.footer {
+  min-width: 262px;
+  font-size: 1.08em;
+  line-height: 1.55;
+}
+.highlight1 {
+  color: #267e6d;
+  font-weight: 700;
+}
+.footer-contacts span {
+  font-size: 0.97em;
+  color: #232424;
+  font-weight: 500;
+  display: inline-block;
+  margin-right: 14px;
+}
+.signature {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  min-width: 150px;
+}
+.signature > div {
+  display: flex;
+  gap: 32px;
+}
+.sign-label {
+  border-top: 1.8px solid #c8c9c9;
+  margin-top: 27px;
+  width: 120px;
+  text-align: center;
+  color: #242527;
+  font-size: 0.98em;
+  font-weight: 500;
+  padding-top: 5px;
+}
+.thankyou {
+  margin-top: 18px;
+  text-align: right;
+}
+.thankyou .highlight {
+  color: #1a9a82;
+  font-weight: 700;
+}
+.thankyou1 {
+  color: #606262;
+  font-size: .78em;
+  font-weight: 400;
+  margin-top: 2px;
+}
+
